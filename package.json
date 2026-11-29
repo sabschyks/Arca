@@ -68,7 +68,7 @@
   },
   "dependencies": {
     "ioredis": "^5.11.1",
-    "lru-cache": "^11.5.3",
+    "lru-cache": "^11.5.4",
     "pino": "^10.4.0",
     "prom-client": "^15.1.3"
   },
