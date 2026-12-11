@@ -15,8 +15,8 @@ importers:
         specifier: ^5.11.1
         version: 5.11.1
       lru-cache:
-        specifier: ^11.5.4
-        version: 11.5.4
+        specifier: ^11.6.0
+        version: 11.6.0
       pino:
         specifier: ^10.4.0
         version: 10.4.0
@@ -2041,8 +2041,8 @@ packages:
   lru-cache@10.4.3:
     resolution: {integrity: sha512-JNAzZcXrCt42VGLuYz0zfAzDfAvJWW6AfYlDBQyDV5DClI2m5sAmK+OIO7s59XfsRsWHp02jAJrRadPRGTt6SQ==}
 
-  lru-cache@11.5.4:
-    resolution: {integrity: sha512-B8nJCTi8JuSaDBg0tBdnImV6j5O2CXaqKfdj24ZTCFbyivN8KZ2Z+RL3aHjwJAfLutD9cNnObG4SIgW4gMufiw==}
+  lru-cache@11.6.0:
+    resolution: {integrity: sha512-YkzBl7mf6lJnQyG73hQg/cP4ScPVne3glI5MWlBRdHawpugolNHSQE6hQQ98JhSLldiMpC0JC38DUgZsKqXrDQ==}
     engines: {node: 20 || >=22}
 
   lru.min@1.1.5:
@@ -3894,7 +3894,7 @@ snapshots:
 
   '@types/lru-cache@7.10.10':
     dependencies:
-      lru-cache: 11.5.4
+      lru-cache: 11.6.0
 
   '@types/node@25.9.13':
     dependencies:
@@ -4664,7 +4664,7 @@ snapshots:
 
   hosted-git-info@9.0.3:
     dependencies:
-      lru-cache: 11.5.4
+      lru-cache: 11.6.0
 
   html-escaper@2.0.2: {}
 
@@ -4923,7 +4923,7 @@ snapshots:
 
   lru-cache@10.4.3: {}
 
-  lru-cache@11.5.4: {}
+  lru-cache@11.6.0: {}
 
   lru.min@1.1.5: {}
 
