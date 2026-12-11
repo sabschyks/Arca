@@ -42,7 +42,7 @@
   "engines": {
     "node": ">=24.24.0"
   },
-  "packageManager": "pnpm@10.34.9",
+  "packageManager": "pnpm@10.34.10",
   "devDependencies": {
     "@biomejs/biome": "^2.6.10",
     "@semantic-release/commit-analyzer": "^13.0.1",
@@ -68,7 +68,7 @@
   },
   "dependencies": {
     "ioredis": "^5.11.1",
-    "lru-cache": "^11.5.4",
+    "lru-cache": "^11.6.0",
     "pino": "^10.4.0",
     "prom-client": "^15.1.3"
   },
