@@ -42,7 +42,7 @@
   "engines": {
     "node": ">=24.24.0"
   },
-  "packageManager": "pnpm@10.34.10",
+  "packageManager": "pnpm@10.34.11",
   "devDependencies": {
     "@biomejs/biome": "^2.6.12",
     "@semantic-release/commit-analyzer": "^13.0.1",
