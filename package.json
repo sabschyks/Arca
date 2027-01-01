@@ -1,6 +1,6 @@
 {
   "name": "@sabschyks/arca",
-  "version": "1.7.0-dev.29",
+  "version": "1.7.0-dev.30",
   "description": "High-concurrency cache coalescing and state management library.",
   "main": "./dist/index.js",
   "module": "./dist/index.mjs",
